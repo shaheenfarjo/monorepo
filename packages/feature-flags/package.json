@@ -11,8 +11,8 @@
     "@repo/auth": "workspace:*",
     "@repo/design-system": "workspace:*",
     "@t3-oss/env-nextjs": "^0.13.10",
-    "@vercel/toolbar": "^0.2.2",
-    "flags": "^4.0.3",
+    "@vercel/toolbar": "^0.2.9",
+    "flags": "^4.7.0",
     "react": "19.3.0",
     "zod": "^4.3.6"
   },
